@@ -1,0 +1,5 @@
+summary: A command-line tool to translates a terminfo file from source format into compiled format
+webpage: https://www.gnu.org/software/ncurses
+version: 6.5
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/tic-6.5-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 90cab57f9aa3489cf99bf3127a18947dd779525826b51426ab706442aaf14642

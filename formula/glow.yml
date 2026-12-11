@@ -1,0 +1,5 @@
+summary: A terminal based markdown reader
+webpage: https://github.com/charmbracelet/glow
+version: 3.1.0
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/glow-3.1.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 12a5db53f44de9cfa5f945b218cb1dd0375c017e538846bb2a3707e8b6843886

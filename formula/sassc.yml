@@ -1,0 +1,5 @@
+summary: A command-line tool to covert SASS to CSS
+webpage: https://github.com/sass/sassc
+version: 3.6.2
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/sassc-3.6.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 36eec53975618f396a9b9e1a406b321d8fbede4eb27b0c59761ef48bf7f1089f

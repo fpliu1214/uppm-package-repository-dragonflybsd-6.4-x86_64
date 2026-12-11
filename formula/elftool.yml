@@ -1,0 +1,5 @@
+summary: A command-line tool to manipulate ELF files
+webpage: https://github.com/leleliu008/elftool
+version: 2026.12.11
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/elftool-2026.12.11-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: fd22fe7d10a47a45acb38924afe853feef963152ae56e46853f556341cae098a

@@ -1,5 +1,5 @@
-summary: a command-line tool for extracting zip-compressed archives(.zip files)
+summary: A command-line tool for extracting zip-compressed archives(.zip files)
 webpage: https://infozip.sourceforge.io/UnZip.html
-version: 6.0.28
-bin-url: https://github.com/leleliu008/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2023.12.04/unzip-6.0.28-dragonflybsd-6.4-x86_64.tar.xz
-bin-sha: 24de8a910dd4719eb2b2cc3bab959671c08b2440a4889941e45da4280ee86d59
+version: 6.0.32
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/unzip-6.0.32-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: cd9f6dc4a3ef4b156079ee6b71dd385f4eb90d9b1da137ad5bbbdbdb5717db44
