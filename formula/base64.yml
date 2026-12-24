@@ -1,5 +1,5 @@
 summary: base64 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.12.11
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/base64-2026.12.11-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: dbaf801e0ede30cdaa555600e263afa0361c2b328fc81387ebd426bd2a9a88fa
+version: 2026.12.24
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/base64-2026.12.24-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 0fe1532eefd21fb3b1fd955471cf2b952f7a6f6e4a7660e73382fa142714d6bd

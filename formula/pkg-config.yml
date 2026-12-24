@@ -1,5 +1,5 @@
 summary: A command-line tool to help you insert the correct compiler options when compiling objects and/or linking libraries
 webpage: https://freedesktop.org/wiki/Software/pkg-config
 version: 0.29.2
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/pkg-config-0.29.2-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: f60bafc6508080c33f3e6f2b5556a42260722589eb4f9ad747c200e1e958da7d
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/pkg-config-0.29.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 82f38d5be3cdc46d7b5fab6443b09f5d210116dd0d1e4cebe679e4e8e29f0d58

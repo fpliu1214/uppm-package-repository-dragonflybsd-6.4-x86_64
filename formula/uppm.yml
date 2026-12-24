@@ -1,5 +1,5 @@
 summary: Universal Prebuild Package Manager
 webpage: https://github.com/leleliu008/uppm
 version: 0.17.0
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/uppm-0.17.0-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 1e0c1c8387e840fb7b8fa2e2db820bfee1c1c96868554c788c60cf2962d21a0a
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/uppm-0.17.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 1a5ce302f0e97f023987ca5d132d1ee0c305c671ef11d99d24c3d8b5c4c55327

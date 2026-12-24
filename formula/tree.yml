@@ -1,5 +1,5 @@
 summary: Display directories as trees (with optional color/HTML output)
 webpage: https://oldmanprogrammer.net/source.php?dir=projects/tree
 version: 2.2.1
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/tree-2.2.1-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 13e570b621468ae983e49e31eb37497189ca62963c5f52c2e303bcff2648acce
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/tree-2.2.1-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 9a431612a02e8319649a06966e9136ccab842534205efb2c9ca05a96e2b3e0fe

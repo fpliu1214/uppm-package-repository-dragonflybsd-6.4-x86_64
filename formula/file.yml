@@ -1,5 +1,5 @@
 summary: A command-line tool to determine file types
 webpage: https://www.darwinsys.com/file
 version: 5.48
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/file-5.48-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: e3af63e73457c13e5087b29d109ac95009923b6b8a66f60b7b83d9a95f9e53b5
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/file-5.48-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 4be80d5995bb0a69fd87b6184fd1f3770e5e99415b44341663acecac2312fcc7

@@ -1,5 +1,5 @@
 summary: GNU File, Shell, and Text utilities
 webpage: https://www.gnu.org/software/coreutils
 version: 9.12
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/coreutils-9.12-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 27cfa6938624bd552917532c27655bfe4fbb1e8ff34686aa8241a45bbab0a245
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/coreutils-9.12-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: dbc467a3d6b389c2e61acbfa344b73987fb5e5a34b557ca2fdd1805744450f4a

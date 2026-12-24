@@ -1,5 +1,5 @@
 summary: A lightweight and portable command-line YAML processor
 webpage: https://mikefarah.gitbook.io/yq
 version: 4.53.3
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/yq-4.53.3-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 1fb618cc4c302688913971da5d6304732463222f3f5f67f97037dcec7bed4784
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/yq-4.53.3-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: fa33aeb854f707fd55e6b3b5b77a39cf41ff748759344c5290487723767888d3

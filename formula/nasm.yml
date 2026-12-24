@@ -1,5 +1,5 @@
 summary: Netwide Assembler (NASM) is an 80x86 assembler
 webpage: https://www.nasm.us
 version: 3.01
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/nasm-3.01-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 8f7b8df352b491e7662f4198a0d09916d9e8a340242e47ca37b62dfa3a56ccc3
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/nasm-3.01-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 767bcc20be91270b120d9a0e2d28882d9b0839a3be4eefffeb0a1accc8c6fb56

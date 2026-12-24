@@ -1,5 +1,5 @@
 summary: base16 encoder and decoder
 webpage: https://github.com/leleliu008/C-examples
-version: 2026.12.11
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/base16-2026.12.11-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 0a8858e7420ff264d4a434ec4275ee7ea12d356dd212cf511173e0b771fda0b7
+version: 2026.12.24
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/base16-2026.12.24-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 5117c7dc599916f3b39511688ae6abd4a32aa7224b3b3084a520333f69d2460b

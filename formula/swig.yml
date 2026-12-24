@@ -1,5 +1,5 @@
 summary: A command-line tool for generating scripting interfaces to C/C++ code
 webpage: https://www.swig.org/
 version: 4.4.1
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/swig-4.4.1-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: aaded090e33c650161b29a28fcc286e9112e745d25d25553b14f0a022e0d1d0e
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/swig-4.4.1-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 1c0d17e1bb6835226e774c4fb70ef183f681532418362443ba3f1f9e275ecf8f

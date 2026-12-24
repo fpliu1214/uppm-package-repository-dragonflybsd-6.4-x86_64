@@ -1,5 +1,5 @@
 summary: A small man page generator
 webpage: https://sr.ht/~sircmpwn/scdoc/
 version: 1.11.4
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/scdoc-1.11.4-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: fd6f408d6ad46f2a3b9de5f7cc75ca4230be8816665e0015dc05430d36add45e
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/scdoc-1.11.4-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 3d02263f4ca36af49618ae8f9e84e35aa2b760ef4523f4a3bdcf17af00866f31

@@ -1,5 +1,5 @@
 summary: Perfect hash function generator
 webpage: https://www.gnu.org/software/gperf
 version: 3.3
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/gperf-3.3-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: ce65e184522fa5e09793f676dd151ee51b3fc4c52a9d91306b1ff3e96495dff9
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/gperf-3.3-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 71b7eef2ed6e1a2ec39d0f6510421c90be1cc61191d61263a5ab9d5808cdfe2d

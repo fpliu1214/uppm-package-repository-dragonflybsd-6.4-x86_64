@@ -1,5 +1,5 @@
 summary: A small static web server without CGI
 webpage: https://unix4lyfe.org/darkhttpd/
 version: 1.17
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/darkhttpd-1.17-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 448dc214019b9762b5533aa7788ee42449e2691226873acb8b7682c701076cae
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/darkhttpd-1.17-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: d1bd47481d35d621f53f07f4dae8a72574e97b28564b6752e50a498fff587391

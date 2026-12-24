@@ -1,5 +1,5 @@
 summary: Maintained ctags implementation
 webpage: https://ctags.io/
-version: 2026.12.11
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/uctags-2026.12.11-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: e057121a3bf327e1c6332733786106b344392b21b31b946cb8637c540ccf577a
+version: 2026.12.24
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/uctags-2026.12.24-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: df44abc70e5c6203a489ed2374f812db7159c0c064a4a781f14ccb672349f47c

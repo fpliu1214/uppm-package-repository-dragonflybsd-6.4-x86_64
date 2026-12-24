@@ -1,5 +1,5 @@
 summary: Portable version of NetBSD make(1)
 webpage: https://www.crufty.net/help/sjg/bmake.html
 version: 20260824
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/bmake-20260824-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 84656d8d447a0419f0b05dac82736ff2910a606dc8c00bc625675f9820cd4ab8
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/bmake-20260824-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: c34091c32d17ac260648deaf4c6a6e005e38c23ad308b17c904ce5c2fe7cba49

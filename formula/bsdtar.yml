@@ -1,5 +1,5 @@
 summary: BSD tar
 webpage: https://www.libarchive.org/
 version: 3.8.11
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/bsdtar-3.8.11-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 48882bfc7937c65d96352c077a7ce03ac9d718928843549c856276452fe7b82f
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/bsdtar-3.8.11-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: b9475ca2676753526bf613a6f09a5fdfbcfbaf3a81d66cac0b16e679ac5fbee6

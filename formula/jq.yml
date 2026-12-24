@@ -1,5 +1,5 @@
 summary: A lightweight and flexible command-line JSON processor
 webpage: https://jqlang.github.io/jq/
 version: 1.8.2
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/jq-1.8.2-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: b37eb2fa070c68211a9f7c6f8374dac94087c30347f962f8d55db484b7bce7e5
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/jq-1.8.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 266ce863e62e8a6a41eb7212e9fecaa6720a18da1cf92cda423640ff523afdd8

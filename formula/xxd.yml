@@ -1,5 +1,5 @@
 summary: A command-line tool to create a hex dump of a given file or standard input
 webpage: https://www.vim.org/
 version: 9.2.0750
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/xxd-9.2.0750-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 20775d229a169f7b19177fc2af5016a775da4756f149dc7d63b8c34c066a180a
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/xxd-9.2.0750-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: f3524fae0f4696caac3f5e2e98dca48895791d5ad19cc3ccea3c3fbe0f0ca2ec

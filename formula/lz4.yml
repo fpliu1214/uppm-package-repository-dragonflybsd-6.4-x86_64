@@ -1,5 +1,5 @@
 summary: Extremely Fast Compression algorithm
 webpage: http://www.lz4.org/
-version: 1.10.0
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/lz4-1.10.0-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: efd3472d5413a5104c8bb15008435cd9183f612dcf682f019f708a555e8a839a
+version: 1.11.1
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/lz4-1.11.1-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: c71596704ff0f362fbf4d34ee49edd0b87a3cd258cc49c4fa0cd9d377092d1ef

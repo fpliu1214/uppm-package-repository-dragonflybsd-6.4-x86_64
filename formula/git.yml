@@ -1,5 +1,5 @@
 summary: A free and open source distributed version control system with speed and efficiency
 webpage: https://git-scm.com/
 version: 2.55.0
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/git-2.55.0-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: bf85a22ce800d06b0b4ac75e778d5b9d0ef93ceaf1dd85196984f1ca7e145a50
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/git-2.55.0-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 0c57517683f18adf170fed6f41e87548cd021765582c6836b58f869fdc28aeba

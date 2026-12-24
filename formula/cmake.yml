@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
 version: 3.31.12
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/cmake-3.31.12-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 1d64e54f1a71ac9744df13d76a2de6f9931bf7d849c90caaaaf24a18b9d16be3
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/cmake-3.31.12-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 4a494da3d6babc921b410202324f3f256d236084e61441fe331b5bddce13124c

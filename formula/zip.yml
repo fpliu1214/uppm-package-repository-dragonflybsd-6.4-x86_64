@@ -1,5 +1,5 @@
 summary: Compression and file packaging/archive utility
 webpage: https://infozip.sourceforge.io/Zip.html
 version: 3.0.13
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/zip-3.0.13-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 92fdeba94f8a75242891d53b1d491e81a42846060e7165885510052f0145b6d2
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/zip-3.0.13-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 40a6513285c320c1fadee75b2f4e63b2a53b68bffb630515f7c4859b330005f7

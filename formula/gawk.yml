@@ -1,5 +1,5 @@
 summary: GNU awk utility
 webpage: https://www.gnu.org/software/gawk
 version: 5.4.2
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/gawk-5.4.2-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 93ce2e6d8d22ecd7e28283850d114815d6eccf560791654c6b54a4c1ecec4b7f
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/gawk-5.4.2-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: cc122856e33c49ed38ebba4d3dcb064807f6d3e13a4282497badcf9ce5c6a0c0

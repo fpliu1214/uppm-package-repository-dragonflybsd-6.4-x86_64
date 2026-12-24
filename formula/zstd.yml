@@ -1,5 +1,5 @@
 summary: A real-time compression utility with high compression ratios
 webpage: https://facebook.github.io/zstd
 version: 1.5.7
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/zstd-1.5.7-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 75c4e11592fc498c743f7b645f8b2d7dcbfa74b3d8a5f8187c517ad59e8f947c
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/zstd-1.5.7-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 5e210be6acbe87e15fc1de3244fb475359329f64ef46de40120ccc667a02d5c2

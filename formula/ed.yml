@@ -1,5 +1,5 @@
 summary: Classic UNIX line editor
 webpage: https://www.gnu.org/software/ed
 version: 1.22.6
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/ed-1.22.6-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: caeae95a7be76b0d7270130d9c0c251dd32f4f807812eae18496613efb9ff1cf
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/ed-1.22.6-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 1a1b0766faefabcc17248990ef7477c6c0eea83cd4ab87e719a36d9d74da90fd

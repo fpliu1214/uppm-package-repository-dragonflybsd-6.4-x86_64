@@ -1,5 +1,5 @@
 summary: GNU version of the tar archiving utility
 webpage: https://www.gnu.org/software/tar
 version: 1.35
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/gtar-1.35-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: 689f3a6e4b6f9b78e38b36923713e6083b4e492ca06bfd971fec02ba576a5204
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/gtar-1.35-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 63decb35d3f9355c7e7ef73307c8e046595bc09d5bf43df9858fef39dbe998b2

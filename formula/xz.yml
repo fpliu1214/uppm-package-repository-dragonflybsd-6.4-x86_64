@@ -1,5 +1,5 @@
 summary: A free, general-purpose data compression with a high compression ratio
 webpage: https://tukaani.org/xz
 version: 5.8.3
-bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.11/xz-5.8.3-dragonflybsd-6.4-x86_64.release.tar.xz
-bin-sha: c3aee88eaf77b41882c983fe9ffa6a0c46853b72d6443b654647761cd0d62636
+bin-url: https://github.com/fpliu1214/uppm-package-repository-dragonflybsd-6.4-x86_64/releases/download/2026.12.24/xz-5.8.3-dragonflybsd-6.4-x86_64.release.tar.xz
+bin-sha: 72284baf84d79babda9b3a8f833651e6f039233409150e22760c5b3dc64b4abe
